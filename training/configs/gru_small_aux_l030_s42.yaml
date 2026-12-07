@@ -1,0 +1,44 @@
+# Aux-target screen, A3 scale: gru_small with aux heads with lambda 0.3 (training/aux_targets.py), dropped at export. Seed 42.
+# Judged with validation.compare vs the same-seed control; verdict by validation.aux_screen.
+name: gru_small_aux_l030_s42
+seed: 42
+device: auto                        # cuda > mps > cpu
+
+data:
+  train: train
+  holdout_split: validation/splits/train_folds.json
+  holdout_fold: 0
+  train_sequences: 1000             # seeded subset of the non-holdout sequences
+  stats_sequences: 200
+
+model:
+  hidden: 128
+  layers: 2
+  dropout: 0.0
+  input_clip: 10.0
+
+train:
+  loss: wpearson
+  epochs: 3
+  max_steps: null
+  window: 2000
+  burn_in: 99
+  buffer_sequences: 32
+  batch_size: 64
+  lr: 1.0e-3
+  lr_schedule: cosine
+  lr_min_ratio: 0.01
+  weight_decay: 1.0e-5
+  grad_clip: 1.0
+  log_every: 50
+  eval_every: 50
+  checkpoint_every: 250             # last.pt is also written at every eval
+  aux_targets: [b_ev1, b_ev3, a_ev3, b_ev10]
+  aux_lambda: 0.3
+
+eval:
+  data: valid
+  sequences: 300
+  batch_size: 32
+  seed: 42                          # check-up subset of gru_small (default: seed)
+  select: last                      # the final weights are exported, in all six runs

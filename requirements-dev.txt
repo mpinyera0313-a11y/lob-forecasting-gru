@@ -1,0 +1,8 @@
+# Training / development only. Inference uses requirements.txt (numpy, onnxruntime, pyarrow).
+-r requirements.txt
+torch==2.14.0
+onnx==1.23.1
+PyYAML==6.0.3
+# EDA (analysis/) only
+matplotlib==3.11.2
+scipy==1.17.1

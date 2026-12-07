@@ -1,0 +1,41 @@
+# C1 regularisation at the final-model length: gru_h128_ep6 with dropout 0.1 between the two GRU layers (nn.GRU's
+# dropout; training only, off in check-ups and in the exported model), nothing else. Judged against gru_h128_ep6:
+# does dropout help once training runs long enough to overfit (ep6 flattens after ~6,000 steps)?
+name: gru_h128_ep6_drop01
+seed: 42
+device: auto                        # cuda > mps > cpu
+
+data:
+  train: train
+  holdout_split: validation/splits/train_folds.json
+  holdout_fold: 0
+  train_sequences: null
+  stats_sequences: 200
+
+model:
+  hidden: 128
+  layers: 2
+  dropout: 0.1                      # between the two GRU layers, training only
+  input_clip: 10.0
+
+train:
+  loss: wpearson
+  epochs: 6
+  max_steps: null
+  window: 2000
+  burn_in: 99
+  buffer_sequences: 32
+  batch_size: 64
+  lr: 1.0e-3
+  lr_schedule: cosine
+  lr_min_ratio: 0.01
+  weight_decay: 1.0e-5
+  grad_clip: 1.0
+  log_every: 50
+  eval_every: 250                   # 1,326 steps/epoch: 32 check-ups over 6 epochs
+  checkpoint_every: 250             # last.pt is also written at every eval
+
+eval:
+  data: valid
+  sequences: 300
+  batch_size: 32

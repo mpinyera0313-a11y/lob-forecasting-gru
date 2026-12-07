@@ -1,0 +1,40 @@
+# Training length at the best recipe's shape: gru_h128_ep6 with 12 epochs instead of 6, nothing else. The cosine
+# schedule counts its total steps from the epochs (15,912), so it spans all 12 epochs and ends at its floor.
+name: gru_h128_ep12
+seed: 42
+device: auto                        # cuda > mps > cpu
+
+data:
+  train: train
+  holdout_split: validation/splits/train_folds.json
+  holdout_fold: 0
+  train_sequences: null
+  stats_sequences: 200
+
+model:
+  hidden: 128
+  layers: 2
+  dropout: 0.0
+  input_clip: 10.0
+
+train:
+  loss: wpearson
+  epochs: 12
+  max_steps: null
+  window: 2000
+  burn_in: 99
+  buffer_sequences: 32
+  batch_size: 64
+  lr: 1.0e-3
+  lr_schedule: cosine
+  lr_min_ratio: 0.01
+  weight_decay: 1.0e-5
+  grad_clip: 1.0
+  log_every: 50
+  eval_every: 500                   # 1,326 steps/epoch: 32 check-ups over 12 epochs
+  checkpoint_every: 500             # last.pt is also written at every eval
+
+eval:
+  data: valid
+  sequences: 300
+  batch_size: 32

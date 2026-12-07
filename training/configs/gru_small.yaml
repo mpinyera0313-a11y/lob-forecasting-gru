@@ -1,0 +1,40 @@
+# A3 dress rehearsal: gru_h128 (same model, loss, cosine lr, 300-sequence check-ups) on 1,000 train sequences,
+# the same amount of data as the ridge in analysis.linear / analysis.history. Laptop (MPS), about an hour.
+name: gru_small
+seed: 42
+device: auto                        # cuda > mps > cpu
+
+data:
+  train: train
+  holdout_split: validation/splits/train_folds.json
+  holdout_fold: 0
+  train_sequences: 1000             # seeded subset of the non-holdout sequences
+  stats_sequences: 200
+
+model:
+  hidden: 128
+  layers: 2
+  dropout: 0.0
+  input_clip: 10.0
+
+train:
+  loss: wpearson
+  epochs: 3
+  max_steps: null
+  window: 2000
+  burn_in: 99
+  buffer_sequences: 32
+  batch_size: 64
+  lr: 1.0e-3
+  lr_schedule: cosine
+  lr_min_ratio: 0.01
+  weight_decay: 1.0e-5
+  grad_clip: 1.0
+  log_every: 50
+  eval_every: 50
+  checkpoint_every: 250             # last.pt is also written at every eval
+
+eval:
+  data: valid
+  sequences: 300
+  batch_size: 32

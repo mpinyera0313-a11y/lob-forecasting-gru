@@ -1,0 +1,44 @@
+# C1 data bet: gru_h128 (3 epochs) trained on folds 1-4 of train plus all of valid.parquet, nothing else in the model
+# or optimiser changes. Valid cannot judge this run: check-ups (best.pt selection) use 300 seeded fold-0 sequences, and
+# the judge is the rest of fold 0, with B2 scored on the same sequences (validation.compare --fold0-rest).
+name: gru_h128_plusvalid
+seed: 42
+device: auto                        # cuda > mps > cpu
+
+data:
+  train: train
+  holdout_split: validation/splits/train_folds.json
+  holdout_fold: 0
+  train_sequences: null
+  stats_sequences: 200              # from train (its sequences come first), as in gru_h128
+  extra_train: [valid]              # + all 1,873 valid sequences (the starter pack FAQ allows train + valid)
+
+model:
+  hidden: 128
+  layers: 2
+  dropout: 0.0
+  input_clip: 10.0
+
+train:
+  loss: wpearson
+  epochs: 3
+  max_steps: null
+  window: 2000
+  burn_in: 99
+  buffer_sequences: 32
+  batch_size: 64
+  lr: 1.0e-3
+  lr_schedule: cosine
+  lr_min_ratio: 0.01
+  weight_decay: 1.0e-5
+  grad_clip: 1.0
+  log_every: 50
+  eval_every: 304                   # 1,619 steps/epoch (10,358 sequences): 16 check-ups over 3 epochs, as gru_h128
+  checkpoint_every: 250             # last.pt is also written at every eval
+
+eval:
+  data: train
+  from_holdout: true                # check-ups: 300 seeded sequences of fold 0
+  sequences: 300
+  seed: 42
+  batch_size: 32

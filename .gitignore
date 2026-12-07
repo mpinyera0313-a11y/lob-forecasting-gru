@@ -1,0 +1,30 @@
+# Environment
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+
+# Organisers' files: get them from the competition starter pack, never commit them
+datasets/
+utils.py
+docs/
+baseline/
+METRIC.md
+
+# Generated artifacts
+training/runs/
+dist/
+submission/model.onnx
+cache/
+reports/eda/partners_cache/
+
+# Large data or checkpoints anywhere
+*.parquet
+*.pt
+*.onnx
+*.zip
+
+# Secrets
+.env
+kaggle.json

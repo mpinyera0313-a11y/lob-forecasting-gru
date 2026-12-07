@@ -1,0 +1,42 @@
+# C1 batch size: gru_h128 with 256 windows per step instead of 64, lr kept at 1e-3. Steps drop 4x (3,978 -> 996), and
+# the cosine schedule spans the run's own counted steps. buffer_sequences grows with it (32 -> 128), so a buffer still
+# gives about 4.5 batches and the batch structure is B2's scaled by 4 (80% full batches); with 32, half the steps
+# would be small leftover batches. Screened at 3 epochs against B2.
+name: gru_h128_b256
+seed: 42
+device: auto                        # cuda > mps > cpu
+
+data:
+  train: train
+  holdout_split: validation/splits/train_folds.json
+  holdout_fold: 0
+  train_sequences: null
+  stats_sequences: 200
+
+model:
+  hidden: 128
+  layers: 2
+  dropout: 0.0
+  input_clip: 10.0
+
+train:
+  loss: wpearson
+  epochs: 3
+  max_steps: null
+  window: 2000
+  burn_in: 99
+  buffer_sequences: 128             # 4x gru_h128, with the batch size
+  batch_size: 256
+  lr: 1.0e-3
+  lr_schedule: cosine
+  lr_min_ratio: 0.01
+  weight_decay: 1.0e-5
+  grad_clip: 1.0
+  log_every: 50
+  eval_every: 63                    # 332 steps/epoch: 16 check-ups over 3 epochs (15 + the last step)
+  checkpoint_every: 63              # last.pt is also written at every eval
+
+eval:
+  data: valid
+  sequences: 300
+  batch_size: 32

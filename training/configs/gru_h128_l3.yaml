@@ -1,0 +1,40 @@
+# C1 size experiment: gru_h128 with 3 GRU layers instead of 2, nothing else (uses part of the speed budget).
+# Screened at 3 epochs against B2.
+name: gru_h128_l3
+seed: 42
+device: auto                        # cuda > mps > cpu
+
+data:
+  train: train
+  holdout_split: validation/splits/train_folds.json
+  holdout_fold: 0
+  train_sequences: null
+  stats_sequences: 200
+
+model:
+  hidden: 128
+  layers: 3
+  dropout: 0.0
+  input_clip: 10.0
+
+train:
+  loss: wpearson
+  epochs: 3
+  max_steps: null
+  window: 2000
+  burn_in: 99
+  buffer_sequences: 32
+  batch_size: 64
+  lr: 1.0e-3
+  lr_schedule: cosine
+  lr_min_ratio: 0.01
+  weight_decay: 1.0e-5
+  grad_clip: 1.0
+  log_every: 50
+  eval_every: 250                   # 1,326 steps/epoch: 16 check-ups over 3 epochs
+  checkpoint_every: 250             # last.pt is also written at every eval
+
+eval:
+  data: valid
+  sequences: 300
+  batch_size: 32

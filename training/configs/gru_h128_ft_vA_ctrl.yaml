@@ -1,0 +1,41 @@
+# Full-scale scored-rows loss test, design (c): fine-tune gru_h128_ep6's weights (cloud/init/gru_h128_ep6.pt,
+# its normalisation included) on valid half A only (936 sequences): 3 epochs, 441 steps, lr 3e-4 cosine to 1e-5, fresh optimiser;
+# unscored_weight 1.0; check-ups on 100 train sequences (a curve only), final weights. Judged on valid half B.
+name: gru_h128_ft_vA_ctrl
+seed: 42
+device: auto
+data:
+  train: valid
+  holdout_split: validation/splits/valid_halves.json
+  holdout_fold: 0
+  train_sequences: null
+  stats_sequences: 200
+model:
+  hidden: 128
+  layers: 2
+  dropout: 0.0
+  input_clip: 10.0
+train:
+  loss: wpearson
+  epochs: 3
+  max_steps: null
+  window: 2000
+  burn_in: 99
+  buffer_sequences: 32
+  batch_size: 64
+  lr: 0.0003
+  lr_schedule: cosine
+  lr_min_ratio: 0.033333
+  weight_decay: 1.0e-05
+  grad_clip: 1.0
+  log_every: 50
+  eval_every: 14
+  checkpoint_every: 14
+  init_from: cloud/init/gru_h128_ep6.pt
+  unscored_weight: 1.0
+eval:
+  data: train
+  sequences: 100
+  seed: 42
+  batch_size: 32
+  select: last

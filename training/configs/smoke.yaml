@@ -1,0 +1,39 @@
+# End-to-end pipeline check: tiny model, a few sequences, runs in about a minute on CPU.
+name: smoke
+seed: 42
+device: cpu
+
+data:
+  train: train                      # "train" / "valid" or a parquet path
+  holdout_split: validation/splits/train_folds.json
+  holdout_fold: 0                   # this fold of train is never trained on
+  train_sequences: 16               # null = all non-holdout sequences
+  stats_sequences: 8                # sequences used to fit feature mean/std
+
+model:
+  hidden: 32
+  layers: 1
+  dropout: 0.0
+  input_clip: 10.0
+
+train:
+  loss: wpearson                    # wpearson | wmse
+  epochs: 1
+  max_steps: 20                     # null = run all epochs
+  window: 1000                      # rows per training window
+  burn_in: 99                       # leading rows of each window excluded from loss
+  buffer_sequences: 8               # sequences read before windows are shuffled
+  batch_size: 16
+  lr: 1.0e-3
+  lr_schedule: cosine               # constant | cosine (decays over the run's total steps)
+  lr_min_ratio: 0.01                # cosine ends at lr * lr_min_ratio
+  weight_decay: 0.0
+  grad_clip: 1.0
+  log_every: 5
+  eval_every: 10
+  checkpoint_every: 7              # last.pt (resumable) also at every eval; 0 = evals only
+
+eval:
+  data: valid
+  sequences: 4                      # null = the full validation set
+  batch_size: 4

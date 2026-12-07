@@ -1,0 +1,42 @@
+# Input-feature screen (2026-10-27): gru_small + mean bid-half minus ask-half volume of i0 and i1
+# (model.inputs: imbalance). One change versus gru_small.yaml (A3, MPS, ~1 h); compare with validation.compare against
+# gru_small_20261026_164139.
+name: gru_small_imbalance
+seed: 42
+device: auto                        # cuda > mps > cpu
+
+data:
+  train: train
+  holdout_split: validation/splits/train_folds.json
+  holdout_fold: 0
+  train_sequences: 1000             # seeded subset of the non-holdout sequences
+  stats_sequences: 200
+
+model:
+  hidden: 128
+  layers: 2
+  dropout: 0.0
+  input_clip: 10.0
+  inputs: [imbalance]               # connectome/features.py InputFeatures
+
+train:
+  loss: wpearson
+  epochs: 3
+  max_steps: null
+  window: 2000
+  burn_in: 99
+  buffer_sequences: 32
+  batch_size: 64
+  lr: 1.0e-3
+  lr_schedule: cosine
+  lr_min_ratio: 0.01
+  weight_decay: 1.0e-5
+  grad_clip: 1.0
+  log_every: 50
+  eval_every: 50
+  checkpoint_every: 250             # last.pt is also written at every eval
+
+eval:
+  data: valid
+  sequences: 300
+  batch_size: 32

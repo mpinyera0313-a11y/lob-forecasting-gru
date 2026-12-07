@@ -1,0 +1,41 @@
+# TCN laptop screen: gru_small (A3) with the TCN instead of the GRU, 64 channels, receptive
+# field 1,024 rows. Compared with A3 (gru_small_20261026_164139). Laptop (MPS), ~15 min.
+name: tcn_small
+seed: 42
+device: auto                        # cuda > mps > cpu
+
+data:
+  train: train
+  holdout_split: validation/splits/train_folds.json
+  holdout_fold: 0
+  train_sequences: 1000             # seeded subset of the non-holdout sequences
+  stats_sequences: 200
+
+model:
+  arch: tcn                         # causal dilated convolutions, kernel 2, dilations 1, 2, 4, ...
+  channels: 64
+  kernel: 2
+  layers: 10                        # receptive field 1 + (2^10 - 1) = 1,024 rows
+  input_clip: 10.0
+
+train:
+  loss: wpearson
+  epochs: 3
+  max_steps: null
+  window: 2000
+  burn_in: 99                       # not used by the TCN: its windows get real context
+  buffer_sequences: 32
+  batch_size: 64
+  lr: 1.0e-3
+  lr_schedule: cosine
+  lr_min_ratio: 0.01
+  weight_decay: 1.0e-5
+  grad_clip: 1.0
+  log_every: 50
+  eval_every: 50
+  checkpoint_every: 250             # last.pt is also written at every eval
+
+eval:
+  data: valid
+  sequences: 300
+  batch_size: 32

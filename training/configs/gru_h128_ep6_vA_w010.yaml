@@ -1,0 +1,46 @@
+# Full-scale scored-rows loss test, design (b): gru_h128_ep6 on train folds 1-4 + valid half A
+# (9,421 sequences, 8,832 steps, 32 check-ups on 300 fold-0 sequences, final weights), unscored_weight 0.1.
+# Judged on valid half B (validation.scored_loss fullscale), never on half A.
+name: gru_h128_ep6_vA_w010
+seed: 42
+device: auto
+data:
+  train: train
+  holdout_split: validation/splits/train_folds.json
+  holdout_fold: 0
+  train_sequences: null
+  stats_sequences: 200
+  extra_train:
+  - valid
+  extra_exclude:
+    split: validation/splits/valid_halves.json
+    fold: 0
+model:
+  hidden: 128
+  layers: 2
+  dropout: 0.0
+  input_clip: 10.0
+train:
+  loss: wpearson
+  epochs: 6
+  max_steps: null
+  window: 2000
+  burn_in: 99
+  buffer_sequences: 32
+  batch_size: 64
+  lr: 0.001
+  lr_schedule: cosine
+  lr_min_ratio: 0.01
+  weight_decay: 1.0e-05
+  grad_clip: 1.0
+  log_every: 50
+  eval_every: 276
+  checkpoint_every: 276
+  unscored_weight: 0.1
+eval:
+  data: train
+  from_holdout: true
+  sequences: 300
+  seed: 42
+  batch_size: 32
+  select: last

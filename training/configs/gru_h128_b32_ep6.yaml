@@ -1,0 +1,40 @@
+# Extremes screen at the best recipe's length: gru_h128_ep6 with batch 32 windows, lr x0.71 (sqrt(32/64)); same buffers, so exactly ep6's windows in ep6's order; nothing else.
+# 14,355 steps (2,391/epoch), 32 check-ups on ep6's 300 valid sequences; cosine to the floor over the counted steps.
+name: gru_h128_b32_ep6
+seed: 42
+device: auto                        # cuda > mps > cpu
+
+data:
+  train: train
+  holdout_split: validation/splits/train_folds.json
+  holdout_fold: 0
+  train_sequences: null
+  stats_sequences: 200
+
+model:
+  hidden: 128
+  layers: 2
+  dropout: 0.0
+  input_clip: 10.0
+
+train:
+  loss: wpearson
+  epochs: 6
+  max_steps: null
+  window: 2000
+  burn_in: 99
+  buffer_sequences: 32
+  batch_size: 32
+  lr: 0.00071
+  lr_schedule: cosine
+  lr_min_ratio: 0.01
+  weight_decay: 1.0e-5
+  grad_clip: 1.0
+  log_every: 50
+  eval_every: 449                   # 2,391 steps/epoch: 32 check-ups over 6 epochs
+  checkpoint_every: 449             # last.pt is also written at every eval
+
+eval:
+  data: valid
+  sequences: 300
+  batch_size: 32

@@ -1,0 +1,44 @@
+# Seed 43 of gru_h128_plusvalid_ep6, nothing else. The seed sets weight init and data order; eval.seed stays 42 so the
+# check-ups, and so the 1,822 fold-0 judge sequences, are the same as the other plusvalid runs'. Second member for a
+# train + valid ensemble (two models fit the server's time).
+name: gru_h128_plusvalid_ep6_seed43
+seed: 43
+device: auto                        # cuda > mps > cpu
+
+data:
+  train: train
+  holdout_split: validation/splits/train_folds.json
+  holdout_fold: 0
+  train_sequences: null
+  stats_sequences: 200              # from train (its sequences come first), as in gru_h128
+  extra_train: [valid]              # + all 1,873 valid sequences (the starter pack FAQ allows train + valid)
+
+model:
+  hidden: 128
+  layers: 2
+  dropout: 0.0
+  input_clip: 10.0
+
+train:
+  loss: wpearson
+  epochs: 6
+  max_steps: null
+  window: 2000
+  burn_in: 99
+  buffer_sequences: 32
+  batch_size: 64
+  lr: 1.0e-3
+  lr_schedule: cosine
+  lr_min_ratio: 0.01
+  weight_decay: 1.0e-5
+  grad_clip: 1.0
+  log_every: 50
+  eval_every: 304                   # 1,619 steps/epoch (10,358 sequences): 32 check-ups over 6 epochs, as gru_h128_ep6
+  checkpoint_every: 250             # last.pt is also written at every eval
+
+eval:
+  data: train
+  from_holdout: true                # check-ups: 300 seeded sequences of fold 0
+  sequences: 300
+  seed: 42                          # same check-ups (and judge subset) as gru_h128_plusvalid
+  batch_size: 32

@@ -1,0 +1,48 @@
+# Final model on all data: gru_h128_plusvalid_ep6 trained on every sequence with targets, i.e. all
+# 10,607 train sequences (fold 0 included) + all 1,873 valid sequences = 12,480, 6 epochs (11,700 steps, +20%).
+# Nothing local can judge it. Check-ups stay on plusvalid_ep6's 300 seeded fold-0 sequences, now in-sample: their curve
+# and the training loss are sanity checks only, so the export is the final weights (eval.select: last), not the best
+# check-up. Further check: validation.agreement against plusvalid_ep6. External judge: the leaderboard.
+name: gru_h128_alldata_ep6
+seed: 42
+device: auto                        # cuda > mps > cpu
+
+data:
+  train: train
+  holdout_split: validation/splits/train_folds.json
+  holdout_fold: 0                   # only says where the check-ups come from
+  train_on_holdout: true            # fold 0 is trained on too
+  train_sequences: null
+  stats_sequences: 200              # from train (its sequences come first), as in gru_h128
+  extra_train: [valid]              # + all 1,873 valid sequences (the starter pack FAQ allows train + valid)
+
+model:
+  hidden: 128
+  layers: 2
+  dropout: 0.0
+  input_clip: 10.0
+
+train:
+  loss: wpearson
+  epochs: 6
+  max_steps: null
+  window: 2000
+  burn_in: 99
+  buffer_sequences: 32
+  batch_size: 64
+  lr: 1.0e-3
+  lr_schedule: cosine
+  lr_min_ratio: 0.01
+  weight_decay: 1.0e-5
+  grad_clip: 1.0
+  log_every: 50
+  eval_every: 366                   # 1,950 steps/epoch (12,480 sequences): 32 check-ups over 6 epochs, as plusvalid_ep6
+  checkpoint_every: 250             # last.pt is also written at every eval
+
+eval:
+  data: train
+  from_holdout: true                # check-ups: plusvalid_ep6's 300 seeded fold-0 sequences (in-sample here)
+  sequences: 300
+  seed: 42
+  batch_size: 32
+  select: last                      # no held-out data to select on: export the final weights
