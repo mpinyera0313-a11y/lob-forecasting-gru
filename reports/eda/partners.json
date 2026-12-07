@@ -1,0 +1,2149 @@
+{
+ "provenance": {
+  "script": "partners",
+  "argv": [],
+  "created": "2026-11-02T14:27:34",
+  "git_commit": "a1e320b",
+  "git_dirty": true,
+  "seed": 0,
+  "sequences": {
+   "valid": 300
+  },
+  "row_groups": {
+   "valid": [
+    4,
+    8,
+    13,
+    25,
+    26,
+    28,
+    35,
+    45,
+    47,
+    50,
+    53,
+    64,
+    72,
+    77,
+    80,
+    81,
+    83,
+    85,
+    88,
+    98,
+    112,
+    118,
+    119,
+    120,
+    129,
+    133,
+    135,
+    140,
+    143,
+    145,
+    152,
+    154,
+    164,
+    180,
+    200,
+    201,
+    209,
+    221,
+    228,
+    229,
+    231,
+    248,
+    253,
+    256,
+    262,
+    265,
+    269,
+    270,
+    277,
+    281,
+    323,
+    328,
+    336,
+    337,
+    340,
+    378,
+    382,
+    390,
+    399,
+    400,
+    401,
+    407,
+    410,
+    412,
+    413,
+    417,
+    421,
+    425,
+    429,
+    439,
+    441,
+    442,
+    471,
+    474,
+    482,
+    484,
+    485,
+    491,
+    497,
+    508,
+    510,
+    528,
+    530,
+    531,
+    533,
+    546,
+    558,
+    561,
+    565,
+    580,
+    591,
+    604,
+    617,
+    618,
+    623,
+    624,
+    629,
+    630,
+    636,
+    649,
+    650,
+    651,
+    671,
+    680,
+    681,
+    684,
+    685,
+    696,
+    704,
+    707,
+    722,
+    730,
+    733,
+    749,
+    757,
+    759,
+    760,
+    761,
+    775,
+    777,
+    781,
+    791,
+    797,
+    798,
+    800,
+    805,
+    815,
+    834,
+    837,
+    851,
+    861,
+    863,
+    864,
+    871,
+    874,
+    877,
+    886,
+    891,
+    895,
+    901,
+    907,
+    913,
+    920,
+    925,
+    945,
+    949,
+    961,
+    962,
+    965,
+    966,
+    985,
+    987,
+    998,
+    1003,
+    1005,
+    1017,
+    1023,
+    1025,
+    1028,
+    1031,
+    1040,
+    1044,
+    1049,
+    1059,
+    1062,
+    1070,
+    1071,
+    1075,
+    1078,
+    1085,
+    1089,
+    1102,
+    1108,
+    1112,
+    1118,
+    1125,
+    1129,
+    1131,
+    1145,
+    1151,
+    1158,
+    1159,
+    1169,
+    1173,
+    1179,
+    1183,
+    1184,
+    1191,
+    1192,
+    1225,
+    1238,
+    1240,
+    1242,
+    1264,
+    1277,
+    1281,
+    1287,
+    1293,
+    1295,
+    1297,
+    1301,
+    1308,
+    1310,
+    1311,
+    1312,
+    1314,
+    1318,
+    1328,
+    1338,
+    1344,
+    1357,
+    1366,
+    1368,
+    1370,
+    1373,
+    1387,
+    1388,
+    1393,
+    1404,
+    1426,
+    1433,
+    1446,
+    1447,
+    1450,
+    1458,
+    1459,
+    1466,
+    1470,
+    1471,
+    1477,
+    1482,
+    1489,
+    1510,
+    1511,
+    1519,
+    1520,
+    1523,
+    1525,
+    1530,
+    1531,
+    1537,
+    1541,
+    1542,
+    1550,
+    1554,
+    1576,
+    1587,
+    1591,
+    1597,
+    1607,
+    1609,
+    1610,
+    1615,
+    1622,
+    1623,
+    1627,
+    1630,
+    1631,
+    1642,
+    1644,
+    1665,
+    1667,
+    1678,
+    1689,
+    1690,
+    1697,
+    1700,
+    1701,
+    1720,
+    1729,
+    1730,
+    1736,
+    1755,
+    1756,
+    1757,
+    1764,
+    1765,
+    1768,
+    1774,
+    1775,
+    1781,
+    1785,
+    1791,
+    1800,
+    1812,
+    1814,
+    1817,
+    1821,
+    1826,
+    1831,
+    1835,
+    1838,
+    1841,
+    1849,
+    1851,
+    1856,
+    1858,
+    1861,
+    1862,
+    1868
+   ]
+  },
+  "note": "valid sample = analysis.structure's; every model scored on sequences it never trained on; fold-0 check: plusvalid_ep6 + Group F partners on fold 0 minus its check-ups"
+ },
+ "groups": {
+  "F": {
+   "step1": {
+    "anchor": "ep6",
+    "seed_partner": "ep6_seed43",
+    "masks": {
+     "all": {
+      "anchor_alone": 0.509833,
+      "anchor_plus_seed": 0.51225,
+      "partners": [
+       {
+        "partner": "lstm",
+        "alone": 0.499616,
+        "pair": 0.512475,
+        "vs_anchor": {
+         "diff": 0.0026421,
+         "ci95": [
+          0.000893488,
+          0.00431759
+         ],
+         "share_not_better": 0.002,
+         "sequences": 300
+        },
+        "vs_anchor_plus_seed": {
+         "diff": 0.000225098,
+         "ci95": [
+          -0.00166191,
+          0.00219531
+         ],
+         "share_not_better": 0.4335,
+         "sequences": 300
+        },
+        "corr_with_anchor": 0.937018,
+        "server_min_pair": 49.2
+       },
+       {
+        "partner": "ep6_seed43",
+        "alone": 0.507515,
+        "pair": 0.51225,
+        "vs_anchor": {
+         "diff": 0.002417,
+         "ci95": [
+          0.000781407,
+          0.00400926
+         ],
+         "share_not_better": 0.002,
+         "sequences": 300
+        },
+        "vs_anchor_plus_seed": {
+         "diff": 0.0,
+         "ci95": [
+          0.0,
+          0.0
+         ],
+         "share_not_better": 1.0,
+         "sequences": 300
+        },
+        "corr_with_anchor": 0.965528,
+        "server_min_pair": 44.7
+       },
+       {
+        "partner": "timing",
+        "alone": 0.506739,
+        "pair": 0.511943,
+        "vs_anchor": {
+         "diff": 0.00210979,
+         "ci95": [
+          0.00059509,
+          0.00356321
+         ],
+         "share_not_better": 0.003,
+         "sequences": 300
+        },
+        "vs_anchor_plus_seed": {
+         "diff": -0.000307211,
+         "ci95": [
+          -0.00190854,
+          0.0012826
+         ],
+         "share_not_better": 0.6725,
+         "sequences": 300
+        },
+        "corr_with_anchor": 0.965017,
+        "server_min_pair": 54.3
+       },
+       {
+        "partner": "h160",
+        "alone": 0.507363,
+        "pair": 0.511874,
+        "vs_anchor": {
+         "diff": 0.00204075,
+         "ci95": [
+          0.000524755,
+          0.00336236
+         ],
+         "share_not_better": 0.004,
+         "sequences": 300
+        },
+        "vs_anchor_plus_seed": {
+         "diff": -0.000376251,
+         "ci95": [
+          -0.00200103,
+          0.00113896
+         ],
+         "share_not_better": 0.692,
+         "sequences": 300
+        },
+        "corr_with_anchor": 0.967673,
+        "server_min_pair": 48.9
+       },
+       {
+        "partner": "tick",
+        "alone": 0.505749,
+        "pair": 0.511517,
+        "vs_anchor": {
+         "diff": 0.00168327,
+         "ci95": [
+          0.000183029,
+          0.00306917
+         ],
+         "share_not_better": 0.012,
+         "sequences": 300
+        },
+        "vs_anchor_plus_seed": {
+         "diff": -0.000733725,
+         "ci95": [
+          -0.00230976,
+          0.000903094
+         ],
+         "share_not_better": 0.8185,
+         "sequences": 300
+        },
+        "corr_with_anchor": 0.964472,
+        "server_min_pair": 48.9
+       },
+       {
+        "partner": "l3",
+        "alone": 0.506265,
+        "pair": 0.511334,
+        "vs_anchor": {
+         "diff": 0.0015004,
+         "ci95": [
+          -0.000199557,
+          0.00305685
+         ],
+         "share_not_better": 0.041,
+         "sequences": 300
+        },
+        "vs_anchor_plus_seed": {
+         "diff": -0.000916595,
+         "ci95": [
+          -0.00254717,
+          0.000710648
+         ],
+         "share_not_better": 0.8675,
+         "sequences": 300
+        },
+        "corr_with_anchor": 0.969359,
+        "server_min_pair": 50.7
+       },
+       {
+        "partner": "seed43",
+        "alone": 0.50516,
+        "pair": 0.511216,
+        "vs_anchor": {
+         "diff": 0.0013824,
+         "ci95": [
+          -0.000421259,
+          0.00297686
+         ],
+         "share_not_better": 0.064,
+         "sequences": 300
+        },
+        "vs_anchor_plus_seed": {
+         "diff": -0.00103459,
+         "ci95": [
+          -0.00238202,
+          0.000323453
+         ],
+         "share_not_better": 0.9355,
+         "sequences": 300
+        },
+        "corr_with_anchor": 0.96451,
+        "server_min_pair": 44.7
+       },
+       {
+        "partner": "wmse",
+        "alone": 0.504135,
+        "pair": 0.510592,
+        "vs_anchor": {
+         "diff": 0.000758237,
+         "ci95": [
+          -0.00065858,
+          0.00207042
+         ],
+         "share_not_better": 0.1415,
+         "sequences": 300
+        },
+        "vs_anchor_plus_seed": {
+         "diff": -0.00165876,
+         "ci95": [
+          -0.00313536,
+          -0.000160156
+         ],
+         "share_not_better": 0.986,
+         "sequences": 300
+        },
+        "corr_with_anchor": 0.968844,
+        "server_min_pair": 44.7
+       },
+       {
+        "partner": "ep6_drop01",
+        "alone": 0.509495,
+        "pair": 0.510502,
+        "vs_anchor": {
+         "diff": 0.000669119,
+         "ci95": [
+          8.17031e-05,
+          0.00124837
+         ],
+         "share_not_better": 0.0145,
+         "sequences": 300
+        },
+        "vs_anchor_plus_seed": {
+         "diff": -0.00174788,
+         "ci95": [
+          -0.0033219,
+          -0.000140682
+         ],
+         "share_not_better": 0.9815,
+         "sequences": 300
+        },
+        "corr_with_anchor": 0.991557,
+        "server_min_pair": 44.7
+       },
+       {
+        "partner": "drop01",
+        "alone": 0.506545,
+        "pair": 0.510459,
+        "vs_anchor": {
+         "diff": 0.000625615,
+         "ci95": [
+          -0.000750666,
+          0.00194886
+         ],
+         "share_not_better": 0.1845,
+         "sequences": 300
+        },
+        "vs_anchor_plus_seed": {
+         "diff": -0.00179138,
+         "ci95": [
+          -0.00336871,
+          -0.000164207
+         ],
+         "share_not_better": 0.9855,
+         "sequences": 300
+        },
+        "corr_with_anchor": 0.978824,
+        "server_min_pair": 44.7
+       },
+       {
+        "partner": "b2",
+        "alone": 0.50652,
+        "pair": 0.510091,
+        "vs_anchor": {
+         "diff": 0.000257683,
+         "ci95": [
+          -0.00105821,
+          0.00150876
+         ],
+         "share_not_better": 0.355,
+         "sequences": 300
+        },
+        "vs_anchor_plus_seed": {
+         "diff": -0.00215932,
+         "ci95": [
+          -0.00370205,
+          -0.000608997
+         ],
+         "share_not_better": 0.996,
+         "sequences": 300
+        },
+        "corr_with_anchor": 0.982248,
+        "server_min_pair": 44.7
+       },
+       {
+        "partner": "b256",
+        "alone": 0.498984,
+        "pair": 0.509732,
+        "vs_anchor": {
+         "diff": -0.000101612,
+         "ci95": [
+          -0.00209494,
+          0.00173083
+         ],
+         "share_not_better": 0.5505,
+         "sequences": 300
+        },
+        "vs_anchor_plus_seed": {
+         "diff": -0.00251861,
+         "ci95": [
+          -0.00457565,
+          -0.000513879
+         ],
+         "share_not_better": 0.991,
+         "sequences": 300
+        },
+        "corr_with_anchor": 0.956976,
+        "server_min_pair": 44.7
+       }
+      ]
+     },
+     "scored": {
+      "anchor_alone": 0.676179,
+      "anchor_plus_seed": 0.678186,
+      "partners": [
+       {
+        "partner": "lstm",
+        "alone": 0.673219,
+        "pair": 0.678628,
+        "vs_anchor": {
+         "diff": 0.00244853,
+         "ci95": [
+          0.000377457,
+          0.00460707
+         ],
+         "share_not_better": 0.0125,
+         "sequences": 300
+        },
+        "vs_anchor_plus_seed": {
+         "diff": 0.000441449,
+         "ci95": [
+          -0.00226422,
+          0.00371399
+         ],
+         "share_not_better": 0.434,
+         "sequences": 300
+        },
+        "corr_with_anchor": null,
+        "server_min_pair": 49.2
+       },
+       {
+        "partner": "timing",
+        "alone": 0.676417,
+        "pair": 0.678307,
+        "vs_anchor": {
+         "diff": 0.00212789,
+         "ci95": [
+          0.000288771,
+          0.00430978
+         ],
+         "share_not_better": 0.009,
+         "sequences": 300
+        },
+        "vs_anchor_plus_seed": {
+         "diff": 0.000120806,
+         "ci95": [
+          -0.00193071,
+          0.00281706
+         ],
+         "share_not_better": 0.5295,
+         "sequences": 300
+        },
+        "corr_with_anchor": null,
+        "server_min_pair": 54.3
+       },
+       {
+        "partner": "ep6_seed43",
+        "alone": 0.676279,
+        "pair": 0.678186,
+        "vs_anchor": {
+         "diff": 0.00200708,
+         "ci95": [
+          -0.000251844,
+          0.00442656
+         ],
+         "share_not_better": 0.0375,
+         "sequences": 300
+        },
+        "vs_anchor_plus_seed": {
+         "diff": 0.0,
+         "ci95": [
+          0.0,
+          0.0
+         ],
+         "share_not_better": 1.0,
+         "sequences": 300
+        },
+        "corr_with_anchor": null,
+        "server_min_pair": 44.7
+       },
+       {
+        "partner": "seed43",
+        "alone": 0.675949,
+        "pair": 0.678123,
+        "vs_anchor": {
+         "diff": 0.00194408,
+         "ci95": [
+          5.3457e-05,
+          0.00412224
+         ],
+         "share_not_better": 0.0205,
+         "sequences": 300
+        },
+        "vs_anchor_plus_seed": {
+         "diff": -6.30051e-05,
+         "ci95": [
+          -0.00192454,
+          0.00245329
+         ],
+         "share_not_better": 0.5735,
+         "sequences": 300
+        },
+        "corr_with_anchor": null,
+        "server_min_pair": 44.7
+       },
+       {
+        "partner": "l3",
+        "alone": 0.676027,
+        "pair": 0.677872,
+        "vs_anchor": {
+         "diff": 0.00169338,
+         "ci95": [
+          6.761e-05,
+          0.00340061
+         ],
+         "share_not_better": 0.0215,
+         "sequences": 300
+        },
+        "vs_anchor_plus_seed": {
+         "diff": -0.000313699,
+         "ci95": [
+          -0.00244801,
+          0.002278
+         ],
+         "share_not_better": 0.637,
+         "sequences": 300
+        },
+        "corr_with_anchor": null,
+        "server_min_pair": 50.7
+       },
+       {
+        "partner": "h160",
+        "alone": 0.675145,
+        "pair": 0.677474,
+        "vs_anchor": {
+         "diff": 0.00129455,
+         "ci95": [
+          -0.000372603,
+          0.00312906
+         ],
+         "share_not_better": 0.0665,
+         "sequences": 300
+        },
+        "vs_anchor_plus_seed": {
+         "diff": -0.000712533,
+         "ci95": [
+          -0.00262673,
+          0.00164233
+         ],
+         "share_not_better": 0.771,
+         "sequences": 300
+        },
+        "corr_with_anchor": null,
+        "server_min_pair": 48.9
+       },
+       {
+        "partner": "wmse",
+        "alone": 0.674341,
+        "pair": 0.677167,
+        "vs_anchor": {
+         "diff": 0.00098745,
+         "ci95": [
+          -0.0002695,
+          0.00251738
+         ],
+         "share_not_better": 0.067,
+         "sequences": 300
+        },
+        "vs_anchor_plus_seed": {
+         "diff": -0.00101963,
+         "ci95": [
+          -0.00271745,
+          0.000850936
+         ],
+         "share_not_better": 0.875,
+         "sequences": 300
+        },
+        "corr_with_anchor": null,
+        "server_min_pair": 44.7
+       },
+       {
+        "partner": "drop01",
+        "alone": 0.675269,
+        "pair": 0.676991,
+        "vs_anchor": {
+         "diff": 0.000811576,
+         "ci95": [
+          -0.000738937,
+          0.00248713
+         ],
+         "share_not_better": 0.1655,
+         "sequences": 300
+        },
+        "vs_anchor_plus_seed": {
+         "diff": -0.00119551,
+         "ci95": [
+          -0.00332417,
+          0.00144673
+         ],
+         "share_not_better": 0.8515,
+         "sequences": 300
+        },
+        "corr_with_anchor": null,
+        "server_min_pair": 44.7
+       },
+       {
+        "partner": "tick",
+        "alone": 0.673055,
+        "pair": 0.676768,
+        "vs_anchor": {
+         "diff": 0.000589258,
+         "ci95": [
+          -0.00109105,
+          0.00240142
+         ],
+         "share_not_better": 0.2575,
+         "sequences": 300
+        },
+        "vs_anchor_plus_seed": {
+         "diff": -0.00141782,
+         "ci95": [
+          -0.0032968,
+          0.000776701
+         ],
+         "share_not_better": 0.912,
+         "sequences": 300
+        },
+        "corr_with_anchor": null,
+        "server_min_pair": 48.9
+       },
+       {
+        "partner": "b2",
+        "alone": 0.675164,
+        "pair": 0.676737,
+        "vs_anchor": {
+         "diff": 0.000558008,
+         "ci95": [
+          -0.00090831,
+          0.00218888
+         ],
+         "share_not_better": 0.258,
+         "sequences": 300
+        },
+        "vs_anchor_plus_seed": {
+         "diff": -0.00144907,
+         "ci95": [
+          -0.00359214,
+          0.00103057
+         ],
+         "share_not_better": 0.8905,
+         "sequences": 300
+        },
+        "corr_with_anchor": null,
+        "server_min_pair": 44.7
+       },
+       {
+        "partner": "ep6_drop01",
+        "alone": 0.676129,
+        "pair": 0.676655,
+        "vs_anchor": {
+         "diff": 0.000475548,
+         "ci95": [
+          -3.61263e-05,
+          0.00101239
+         ],
+         "share_not_better": 0.035,
+         "sequences": 300
+        },
+        "vs_anchor_plus_seed": {
+         "diff": -0.00153153,
+         "ci95": [
+          -0.00374596,
+          0.000708356
+         ],
+         "share_not_better": 0.919,
+         "sequences": 300
+        },
+        "corr_with_anchor": null,
+        "server_min_pair": 44.7
+       },
+       {
+        "partner": "b256",
+        "alone": 0.668747,
+        "pair": 0.675725,
+        "vs_anchor": {
+         "diff": -0.000454086,
+         "ci95": [
+          -0.00255374,
+          0.00177031
+         ],
+         "share_not_better": 0.6835,
+         "sequences": 300
+        },
+        "vs_anchor_plus_seed": {
+         "diff": -0.00246117,
+         "ci95": [
+          -0.00505662,
+          0.000691321
+         ],
+         "share_not_better": 0.951,
+         "sequences": 300
+        },
+        "corr_with_anchor": null,
+        "server_min_pair": 44.7
+       }
+      ]
+     }
+    }
+   },
+   "subsets": {
+    "3": [
+     {
+      "members": [
+       "ep6",
+       "ep6_seed43",
+       "lstm"
+      ],
+      "wp": 0.5136,
+      "wp_unclipped": 0.513584,
+      "server_min": 71.5
+     },
+     {
+      "members": [
+       "ep6_seed43",
+       "ep6_drop01",
+       "lstm"
+      ],
+      "wp": 0.51334,
+      "wp_unclipped": 0.513325,
+      "server_min": 71.5
+     },
+     {
+      "members": [
+       "ep6",
+       "ep6_seed43",
+       "timing"
+      ],
+      "wp": 0.512847,
+      "wp_unclipped": 0.512834,
+      "server_min": 76.7
+     },
+     {
+      "members": [
+       "ep6",
+       "ep6_seed43",
+       "h160"
+      ],
+      "wp": 0.512799,
+      "wp_unclipped": 0.512818,
+      "server_min": 71.3
+     },
+     {
+      "members": [
+       "ep6",
+       "h160",
+       "lstm"
+      ],
+      "wp": 0.51277,
+      "wp_unclipped": 0.512753,
+      "server_min": 75.8
+     }
+    ],
+    "4": [
+     {
+      "members": [
+       "ep6",
+       "ep6_seed43",
+       "ep6_drop01",
+       "lstm"
+      ],
+      "wp": 0.513603,
+      "wp_unclipped": 0.513585,
+      "server_min": 93.9
+     },
+     {
+      "members": [
+       "ep6",
+       "ep6_seed43",
+       "h160",
+       "lstm"
+      ],
+      "wp": 0.513495,
+      "wp_unclipped": 0.513478,
+      "server_min": 98.1
+     },
+     {
+      "members": [
+       "ep6",
+       "ep6_seed43",
+       "timing",
+       "lstm"
+      ],
+      "wp": 0.513505,
+      "wp_unclipped": 0.513473,
+      "server_min": 103.5
+     },
+     {
+      "members": [
+       "ep6_seed43",
+       "ep6_drop01",
+       "h160",
+       "lstm"
+      ],
+      "wp": 0.513299,
+      "wp_unclipped": 0.513281,
+      "server_min": 98.1
+     },
+     {
+      "members": [
+       "ep6_seed43",
+       "ep6_drop01",
+       "timing",
+       "lstm"
+      ],
+      "wp": 0.513298,
+      "wp_unclipped": 0.513266,
+      "server_min": 103.5
+     }
+    ]
+   },
+   "step2": {
+    "anchor_unclipped": 0.509825,
+    "partners": {
+     "lstm": {
+      "pair_unclipped": 0.512471,
+      "oracle_pick_per_sequence": 0.511184,
+      "oracle_pick_tick_unit": 0.509825,
+      "oracle_weights_tick_unit": 0.512816,
+      "oracle_weights_tick_unit_values": {
+       "0": 0.55,
+       "1": 0.55,
+       "2": 0.6,
+       "3": 0.5
+      },
+      "oracle_pick_activity_quartile": 0.509825,
+      "oracle_weights_activity_quartile": 0.512814,
+      "oracle_weights_activity_quartile_values": {
+       "0": 0.55,
+       "1": 0.45,
+       "2": 0.5,
+       "3": 0.5
+      },
+      "oracle_pick_volatility_quartile": 0.509825,
+      "oracle_weights_volatility_quartile": 0.512503,
+      "oracle_weights_volatility_quartile_values": {
+       "0": 0.5,
+       "1": 0.55,
+       "2": 0.5,
+       "3": 0.5
+      },
+      "oracle_pick_time": 0.509825,
+      "oracle_weights_time": 0.512542,
+      "oracle_weights_time_values": {
+       "0": 0.5,
+       "1": 0.55
+      },
+      "best_ceiling_vs_anchor": 0.002991,
+      "best_ceiling_vs_pair": 0.000345041
+     },
+     "timing": {
+      "pair_unclipped": 0.511897,
+      "oracle_pick_per_sequence": 0.517226,
+      "oracle_pick_tick_unit": 0.51044,
+      "oracle_weights_tick_unit": 0.512458,
+      "oracle_weights_tick_unit_values": {
+       "0": 0.55,
+       "1": 0.55,
+       "2": 0.8,
+       "3": 0.35
+      },
+      "oracle_pick_activity_quartile": 0.50992,
+      "oracle_weights_activity_quartile": 0.512267,
+      "oracle_weights_activity_quartile_values": {
+       "0": 0.75,
+       "1": 0.55,
+       "2": 0.45,
+       "3": 0.55
+      },
+      "oracle_pick_volatility_quartile": 0.509825,
+      "oracle_weights_volatility_quartile": 0.51218,
+      "oracle_weights_volatility_quartile_values": {
+       "0": 0.75,
+       "1": 0.55,
+       "2": 0.7,
+       "3": 0.5
+      },
+      "oracle_pick_time": 0.509825,
+      "oracle_weights_time": 0.512064,
+      "oracle_weights_time_values": {
+       "0": 0.55,
+       "1": 0.6
+      },
+      "best_ceiling_vs_anchor": 0.00740134,
+      "best_ceiling_vs_pair": 0.00532859
+     },
+     "h160": {
+      "pair_unclipped": 0.511884,
+      "oracle_pick_per_sequence": 0.516962,
+      "oracle_pick_tick_unit": 0.509974,
+      "oracle_weights_tick_unit": 0.512229,
+      "oracle_weights_tick_unit_values": {
+       "0": 0.5,
+       "1": 0.55,
+       "2": 0.8,
+       "3": 0.45
+      },
+      "oracle_pick_activity_quartile": 0.51011,
+      "oracle_weights_activity_quartile": 0.512178,
+      "oracle_weights_activity_quartile_values": {
+       "0": 0.75,
+       "1": 0.6,
+       "2": 0.45,
+       "3": 0.45
+      },
+      "oracle_pick_volatility_quartile": 0.509894,
+      "oracle_weights_volatility_quartile": 0.512194,
+      "oracle_weights_volatility_quartile_values": {
+       "0": 0.6,
+       "1": 0.55,
+       "2": 0.8,
+       "3": 0.5
+      },
+      "oracle_pick_time": 0.509825,
+      "oracle_weights_time": 0.512009,
+      "oracle_weights_time_values": {
+       "0": 0.5,
+       "1": 0.6
+      },
+      "best_ceiling_vs_anchor": 0.00713722,
+      "best_ceiling_vs_pair": 0.0050783
+     },
+     "ep6_seed43": {
+      "pair_unclipped": 0.51227,
+      "oracle_pick_per_sequence": 0.517476,
+      "oracle_pick_tick_unit": 0.510187,
+      "oracle_weights_tick_unit": 0.512484,
+      "oracle_weights_tick_unit_values": {
+       "0": 0.45,
+       "1": 0.55,
+       "2": 0.7,
+       "3": 0.65
+      },
+      "oracle_pick_activity_quartile": 0.51076,
+      "oracle_weights_activity_quartile": 0.512672,
+      "oracle_weights_activity_quartile_values": {
+       "0": 0.75,
+       "1": 0.6,
+       "2": 0.45,
+       "3": 0.4
+      },
+      "oracle_pick_volatility_quartile": 0.510211,
+      "oracle_weights_volatility_quartile": 0.512494,
+      "oracle_weights_volatility_quartile_values": {
+       "0": 0.65,
+       "1": 0.45,
+       "2": 0.55,
+       "3": 0.65
+      },
+      "oracle_pick_time": 0.509825,
+      "oracle_weights_time": 0.512392,
+      "oracle_weights_time_values": {
+       "0": 0.8,
+       "1": 0.55
+      },
+      "best_ceiling_vs_anchor": 0.00765146,
+      "best_ceiling_vs_pair": 0.0052056
+     }
+    }
+   },
+   "step3_ran": true,
+   "step3": {
+    "partner": "timing",
+    "tests": {
+     "time": [
+      {
+       "weights": {
+        "0": 0.6,
+        "1": 0.65
+       },
+       "diff": -4.15888e-05,
+       "ci95": [
+        -0.000637686,
+        0.000532264
+       ],
+       "share_not_better": 0.553,
+       "sequences": 150
+      },
+      {
+       "weights": {
+        "0": 0.5,
+        "1": 0.55
+       },
+       "diff": 0.000164574,
+       "ci95": [
+        -6.5118e-05,
+        0.000401062
+       ],
+       "share_not_better": 0.083,
+       "sequences": 150
+      }
+     ],
+     "activity_quartile": [
+      {
+       "weights": {
+        "0": 0.8,
+        "1": 0.65,
+        "2": 0.4,
+        "3": 0.55
+       },
+       "diff": 1.4017e-05,
+       "ci95": [
+        -0.000978429,
+        0.00096024
+       ],
+       "share_not_better": 0.4845,
+       "sequences": 150
+      },
+      {
+       "weights": {
+        "0": 0.75,
+        "1": 0.45,
+        "2": 0.55,
+        "3": 0.5
+       },
+       "diff": 0.00034663,
+       "ci95": [
+        -0.000453539,
+        0.00116543
+       ],
+       "share_not_better": 0.1995,
+       "sequences": 150
+      }
+     ],
+     "tick_unit": [
+      {
+       "weights": {
+        "0": 0.6,
+        "1": 0.4,
+        "2": 0.85,
+        "3": 0.55
+       },
+       "diff": -8.67382e-05,
+       "ci95": [
+        -0.000723247,
+        0.00063536
+       ],
+       "share_not_better": 0.6045,
+       "sequences": 150
+      },
+      {
+       "weights": {
+        "0": 0.5,
+        "1": 0.7,
+        "2": 0.75,
+        "3": 0.15
+       },
+       "diff": -6.93212e-05,
+       "ci95": [
+        -0.00111405,
+        0.00116005
+       ],
+       "share_not_better": 0.531,
+       "sequences": 150
+      }
+     ]
+    }
+   }
+  },
+  "A": {
+   "step1": {
+    "anchor": "a3",
+    "seed_partner": "a3_seed43",
+    "masks": {
+     "all": {
+      "anchor_alone": 0.468104,
+      "anchor_plus_seed": 0.47224,
+      "partners": [
+       {
+        "partner": "a3_seed43",
+        "alone": 0.468796,
+        "pair": 0.47224,
+        "vs_anchor": {
+         "diff": 0.00413619,
+         "ci95": [
+          0.00196792,
+          0.0064619
+         ],
+         "share_not_better": 0.0005,
+         "sequences": 300
+        },
+        "vs_anchor_plus_seed": {
+         "diff": 0.0,
+         "ci95": [
+          0.0,
+          0.0
+         ],
+         "share_not_better": 1.0,
+         "sequences": 300
+        },
+        "corr_with_anchor": 0.962636,
+        "server_min_pair": 44.7
+       },
+       {
+        "partner": "flow",
+        "alone": 0.470321,
+        "pair": 0.471405,
+        "vs_anchor": {
+         "diff": 0.00330078,
+         "ci95": [
+          0.00222433,
+          0.00445799
+         ],
+         "share_not_better": 0.0,
+         "sequences": 300
+        },
+        "vs_anchor_plus_seed": {
+         "diff": -0.000835409,
+         "ci95": [
+          -0.00301262,
+          0.00125803
+         ],
+         "share_not_better": 0.7835,
+         "sequences": 300
+        },
+        "corr_with_anchor": 0.978124,
+        "server_min_pair": 56.3
+       },
+       {
+        "partner": "activity",
+        "alone": 0.468267,
+        "pair": 0.469822,
+        "vs_anchor": {
+         "diff": 0.00171812,
+         "ci95": [
+          0.00102602,
+          0.002455
+         ],
+         "share_not_better": 0.0,
+         "sequences": 300
+        },
+        "vs_anchor_plus_seed": {
+         "diff": -0.00241806,
+         "ci95": [
+          -0.00466438,
+          -0.000295752
+         ],
+         "share_not_better": 0.988,
+         "sequences": 300
+        },
+        "corr_with_anchor": 0.983348,
+        "server_min_pair": 53.2
+       },
+       {
+        "partner": "tick",
+        "alone": 0.467292,
+        "pair": 0.469555,
+        "vs_anchor": {
+         "diff": 0.0014506,
+         "ci95": [
+          0.000652842,
+          0.00218764
+         ],
+         "share_not_better": 0.0,
+         "sequences": 300
+        },
+        "vs_anchor_plus_seed": {
+         "diff": -0.00268559,
+         "ci95": [
+          -0.00539457,
+          -0.000324225
+         ],
+         "share_not_better": 0.99,
+         "sequences": 300
+        },
+        "corr_with_anchor": 0.98134,
+        "server_min_pair": 48.9
+       },
+       {
+        "partner": "imbalance",
+        "alone": 0.467209,
+        "pair": 0.469204,
+        "vs_anchor": {
+         "diff": 0.0010995,
+         "ci95": [
+          0.000379413,
+          0.0018709
+         ],
+         "share_not_better": 0.0015,
+         "sequences": 300
+        },
+        "vs_anchor_plus_seed": {
+         "diff": -0.00303669,
+         "ci95": [
+          -0.00508311,
+          -0.00103263
+         ],
+         "share_not_better": 0.998,
+         "sequences": 300
+        },
+        "corr_with_anchor": 0.984375,
+        "server_min_pair": 44.7
+       },
+       {
+        "partner": "tcn",
+        "alone": 0.45775,
+        "pair": 0.468564,
+        "vs_anchor": {
+         "diff": 0.000460236,
+         "ci95": [
+          -0.00182067,
+          0.00285077
+         ],
+         "share_not_better": 0.355,
+         "sequences": 300
+        },
+        "vs_anchor_plus_seed": {
+         "diff": -0.00367595,
+         "ci95": [
+          -0.0058654,
+          -0.00146172
+         ],
+         "share_not_better": 1.0,
+         "sequences": 300
+        },
+        "corr_with_anchor": 0.928883,
+        "server_min_pair": 51.6
+       },
+       {
+        "partner": "tcn_c32",
+        "alone": 0.449251,
+        "pair": 0.464557,
+        "vs_anchor": {
+         "diff": -0.00354683,
+         "ci95": [
+          -0.00627861,
+          -0.000797635
+         ],
+         "share_not_better": 0.992,
+         "sequences": 300
+        },
+        "vs_anchor_plus_seed": {
+         "diff": -0.00768301,
+         "ci95": [
+          -0.0102643,
+          -0.00506353
+         ],
+         "share_not_better": 1.0,
+         "sequences": 300
+        },
+        "corr_with_anchor": 0.910885,
+        "server_min_pair": 45.6
+       },
+       {
+        "partner": "tcn_rf2k",
+        "alone": 0.445695,
+        "pair": 0.463841,
+        "vs_anchor": {
+         "diff": -0.00426345,
+         "ci95": [
+          -0.00708684,
+          -0.00130671
+         ],
+         "share_not_better": 0.998,
+         "sequences": 300
+        },
+        "vs_anchor_plus_seed": {
+         "diff": -0.00839964,
+         "ci95": [
+          -0.0110656,
+          -0.0058003
+         ],
+         "share_not_better": 1.0,
+         "sequences": 300
+        },
+        "corr_with_anchor": 0.903217,
+        "server_min_pair": 58.4
+       }
+      ]
+     },
+     "scored": {
+      "anchor_alone": 0.649629,
+      "anchor_plus_seed": 0.651764,
+      "partners": [
+       {
+        "partner": "flow",
+        "alone": 0.650935,
+        "pair": 0.651875,
+        "vs_anchor": {
+         "diff": 0.00224602,
+         "ci95": [
+          0.0013758,
+          0.00311717
+         ],
+         "share_not_better": 0.0,
+         "sequences": 300
+        },
+        "vs_anchor_plus_seed": {
+         "diff": 0.000110798,
+         "ci95": [
+          -0.0014515,
+          0.00164864
+         ],
+         "share_not_better": 0.4275,
+         "sequences": 300
+        },
+        "corr_with_anchor": null,
+        "server_min_pair": 56.3
+       },
+       {
+        "partner": "a3_seed43",
+        "alone": 0.648936,
+        "pair": 0.651764,
+        "vs_anchor": {
+         "diff": 0.00213522,
+         "ci95": [
+          0.000834888,
+          0.00346279
+         ],
+         "share_not_better": 0.001,
+         "sequences": 300
+        },
+        "vs_anchor_plus_seed": {
+         "diff": 0.0,
+         "ci95": [
+          0.0,
+          0.0
+         ],
+         "share_not_better": 1.0,
+         "sequences": 300
+        },
+        "corr_with_anchor": null,
+        "server_min_pair": 44.7
+       },
+       {
+        "partner": "activity",
+        "alone": 0.649867,
+        "pair": 0.650968,
+        "vs_anchor": {
+         "diff": 0.00133966,
+         "ci95": [
+          0.000752936,
+          0.00196074
+         ],
+         "share_not_better": 0.0,
+         "sequences": 300
+        },
+        "vs_anchor_plus_seed": {
+         "diff": -0.000795562,
+         "ci95": [
+          -0.00222991,
+          0.00053481
+         ],
+         "share_not_better": 0.879,
+         "sequences": 300
+        },
+        "corr_with_anchor": null,
+        "server_min_pair": 53.2
+       },
+       {
+        "partner": "imbalance",
+        "alone": 0.649148,
+        "pair": 0.650587,
+        "vs_anchor": {
+         "diff": 0.00095851,
+         "ci95": [
+          0.000398663,
+          0.00150614
+         ],
+         "share_not_better": 0.0005,
+         "sequences": 300
+        },
+        "vs_anchor_plus_seed": {
+         "diff": -0.00117671,
+         "ci95": [
+          -0.00246505,
+          7.11235e-05
+         ],
+         "share_not_better": 0.961,
+         "sequences": 300
+        },
+        "corr_with_anchor": null,
+        "server_min_pair": 44.7
+       },
+       {
+        "partner": "tick",
+        "alone": 0.64826,
+        "pair": 0.650298,
+        "vs_anchor": {
+         "diff": 0.000669684,
+         "ci95": [
+          4.47688e-05,
+          0.00128822
+         ],
+         "share_not_better": 0.02,
+         "sequences": 300
+        },
+        "vs_anchor_plus_seed": {
+         "diff": -0.00146554,
+         "ci95": [
+          -0.00277907,
+          -0.000170372
+         ],
+         "share_not_better": 0.989,
+         "sequences": 300
+        },
+        "corr_with_anchor": null,
+        "server_min_pair": 48.9
+       },
+       {
+        "partner": "tcn",
+        "alone": 0.642092,
+        "pair": 0.649259,
+        "vs_anchor": {
+         "diff": -0.000370242,
+         "ci95": [
+          -0.00223105,
+          0.00162452
+         ],
+         "share_not_better": 0.6505,
+         "sequences": 300
+        },
+        "vs_anchor_plus_seed": {
+         "diff": -0.00250547,
+         "ci95": [
+          -0.00454529,
+          -0.000527836
+         ],
+         "share_not_better": 0.9915,
+         "sequences": 300
+        },
+        "corr_with_anchor": null,
+        "server_min_pair": 51.6
+       },
+       {
+        "partner": "tcn_rf2k",
+        "alone": 0.628816,
+        "pair": 0.643649,
+        "vs_anchor": {
+         "diff": -0.00597971,
+         "ci95": [
+          -0.00822585,
+          -0.00353177
+         ],
+         "share_not_better": 1.0,
+         "sequences": 300
+        },
+        "vs_anchor_plus_seed": {
+         "diff": -0.00811493,
+         "ci95": [
+          -0.0104948,
+          -0.00575088
+         ],
+         "share_not_better": 1.0,
+         "sequences": 300
+        },
+        "corr_with_anchor": null,
+        "server_min_pair": 58.4
+       },
+       {
+        "partner": "tcn_c32",
+        "alone": 0.628637,
+        "pair": 0.642447,
+        "vs_anchor": {
+         "diff": -0.00718221,
+         "ci95": [
+          -0.00963613,
+          -0.00482228
+         ],
+         "share_not_better": 1.0,
+         "sequences": 300
+        },
+        "vs_anchor_plus_seed": {
+         "diff": -0.00931743,
+         "ci95": [
+          -0.0118028,
+          -0.0069934
+         ],
+         "share_not_better": 1.0,
+         "sequences": 300
+        },
+        "corr_with_anchor": null,
+        "server_min_pair": 45.6
+       }
+      ]
+     }
+    }
+   },
+   "subsets": {
+    "3": [
+     {
+      "members": [
+       "a3_seed43",
+       "tick",
+       "flow"
+      ],
+      "wp": 0.473757,
+      "wp_unclipped": 0.473719,
+      "server_min": 82.9
+     },
+     {
+      "members": [
+       "a3_seed43",
+       "activity",
+       "flow"
+      ],
+      "wp": 0.473735,
+      "wp_unclipped": 0.473699,
+      "server_min": 87.2
+     },
+     {
+      "members": [
+       "a3",
+       "a3_seed43",
+       "flow"
+      ],
+      "wp": 0.473676,
+      "wp_unclipped": 0.473633,
+      "server_min": 78.7
+     },
+     {
+      "members": [
+       "a3_seed43",
+       "imbalance",
+       "flow"
+      ],
+      "wp": 0.473284,
+      "wp_unclipped": 0.473241,
+      "server_min": 78.7
+     },
+     {
+      "members": [
+       "a3_seed43",
+       "flow",
+       "tcn"
+      ],
+      "wp": 0.473453,
+      "wp_unclipped": 0.472949,
+      "server_min": 85.6
+     }
+    ],
+    "4": [
+     {
+      "members": [
+       "a3_seed43",
+       "tick",
+       "flow",
+       "tcn"
+      ],
+      "wp": 0.473889,
+      "wp_unclipped": 0.473551,
+      "server_min": 112.2
+     },
+     {
+      "members": [
+       "a3",
+       "a3_seed43",
+       "flow",
+       "tcn"
+      ],
+      "wp": 0.473856,
+      "wp_unclipped": 0.473519,
+      "server_min": 107.9
+     },
+     {
+      "members": [
+       "a3_seed43",
+       "activity",
+       "flow",
+       "tcn"
+      ],
+      "wp": 0.473814,
+      "wp_unclipped": 0.473488,
+      "server_min": 116.4
+     },
+     {
+      "members": [
+       "a3_seed43",
+       "tick",
+       "activity",
+       "flow"
+      ],
+      "wp": 0.473458,
+      "wp_unclipped": 0.473423,
+      "server_min": 113.8
+     },
+     {
+      "members": [
+       "a3",
+       "a3_seed43",
+       "tick",
+       "flow"
+      ],
+      "wp": 0.4734,
+      "wp_unclipped": 0.473361,
+      "server_min": 105.3
+     }
+    ]
+   },
+   "step2": {
+    "anchor_unclipped": 0.468063,
+    "partners": {
+     "flow": {
+      "pair_unclipped": 0.471359,
+      "oracle_pick_per_sequence": 0.477609,
+      "oracle_pick_tick_unit": 0.470272,
+      "oracle_weights_tick_unit": 0.471956,
+      "oracle_weights_tick_unit_values": {
+       "0": 0.4,
+       "1": 0.55,
+       "2": 0.05,
+       "3": 0.5
+      },
+      "oracle_pick_activity_quartile": 0.470306,
+      "oracle_weights_activity_quartile": 0.472139,
+      "oracle_weights_activity_quartile_values": {
+       "0": 0.0,
+       "1": 0.5,
+       "2": 0.55,
+       "3": 0.45
+      },
+      "oracle_pick_volatility_quartile": 0.470272,
+      "oracle_weights_volatility_quartile": 0.471545,
+      "oracle_weights_volatility_quartile_values": {
+       "0": 0.45,
+       "1": 0.3,
+       "2": 0.3,
+       "3": 0.45
+      },
+      "oracle_pick_time": 0.470272,
+      "oracle_weights_time": 0.471492,
+      "oracle_weights_time_values": {
+       "0": 0.5,
+       "1": 0.35
+      },
+      "best_ceiling_vs_anchor": 0.00954651,
+      "best_ceiling_vs_pair": 0.00625043
+     },
+     "activity": {
+      "pair_unclipped": 0.46979,
+      "oracle_pick_per_sequence": 0.473527,
+      "oracle_pick_tick_unit": 0.469088,
+      "oracle_weights_tick_unit": 0.470179,
+      "oracle_weights_tick_unit_values": {
+       "0": 0.6,
+       "1": 0.65,
+       "2": 0.15,
+       "3": 0.45
+      },
+      "oracle_pick_activity_quartile": 0.469375,
+      "oracle_weights_activity_quartile": 0.470365,
+      "oracle_weights_activity_quartile_values": {
+       "0": 0.05,
+       "1": 0.6,
+       "2": 0.55,
+       "3": 0.65
+      },
+      "oracle_pick_volatility_quartile": 0.46967,
+      "oracle_weights_volatility_quartile": 0.470518,
+      "oracle_weights_volatility_quartile_values": {
+       "0": 0.2,
+       "1": 0.15,
+       "2": 0.45,
+       "3": 0.8
+      },
+      "oracle_pick_time": 0.46825,
+      "oracle_weights_time": 0.469813,
+      "oracle_weights_time_values": {
+       "0": 0.7,
+       "1": 0.5
+      },
+      "best_ceiling_vs_anchor": 0.00546398,
+      "best_ceiling_vs_pair": 0.00373697
+     },
+     "tick": {
+      "pair_unclipped": 0.469519,
+      "oracle_pick_per_sequence": 0.478457,
+      "oracle_pick_tick_unit": 0.46938,
+      "oracle_weights_tick_unit": 0.470659,
+      "oracle_weights_tick_unit_values": {
+       "0": 0.5,
+       "1": 0.9,
+       "2": 0.05,
+       "3": 0.55
+      },
+      "oracle_pick_activity_quartile": 0.468182,
+      "oracle_weights_activity_quartile": 0.469955,
+      "oracle_weights_activity_quartile_values": {
+       "0": 0.3,
+       "1": 0.6,
+       "2": 0.8,
+       "3": 0.5
+      },
+      "oracle_pick_volatility_quartile": 0.468063,
+      "oracle_weights_volatility_quartile": 0.469703,
+      "oracle_weights_volatility_quartile_values": {
+       "0": 0.6,
+       "1": 0.5,
+       "2": 0.4,
+       "3": 0.65
+      },
+      "oracle_pick_time": 0.468063,
+      "oracle_weights_time": 0.469618,
+      "oracle_weights_time_values": {
+       "0": 0.9,
+       "1": 0.55
+      },
+      "best_ceiling_vs_anchor": 0.010394,
+      "best_ceiling_vs_pair": 0.00893798
+     },
+     "a3_seed43": {
+      "pair_unclipped": 0.472198,
+      "oracle_pick_per_sequence": 0.479312,
+      "oracle_pick_tick_unit": 0.471274,
+      "oracle_weights_tick_unit": 0.47287,
+      "oracle_weights_tick_unit_values": {
+       "0": 0.7,
+       "1": 0.6,
+       "2": 0.35,
+       "3": 0.2
+      },
+      "oracle_pick_activity_quartile": 0.470705,
+      "oracle_weights_activity_quartile": 0.472924,
+      "oracle_weights_activity_quartile_values": {
+       "0": 0.2,
+       "1": 0.6,
+       "2": 0.45,
+       "3": 0.7
+      },
+      "oracle_pick_volatility_quartile": 0.470274,
+      "oracle_weights_volatility_quartile": 0.472552,
+      "oracle_weights_volatility_quartile_values": {
+       "0": 0.4,
+       "1": 0.35,
+       "2": 0.4,
+       "3": 0.65
+      },
+      "oracle_pick_time": 0.468837,
+      "oracle_weights_time": 0.472215,
+      "oracle_weights_time_values": {
+       "0": 0.65,
+       "1": 0.5
+      },
+      "best_ceiling_vs_anchor": 0.0112495,
+      "best_ceiling_vs_pair": 0.00711428
+     }
+    }
+   },
+   "step3_ran": true,
+   "step3": {
+    "partner": "tick",
+    "tests": {
+     "time": [
+      {
+       "weights": {
+        "0": 1.0,
+        "1": 0.4
+       },
+       "diff": -0.0004297,
+       "ci95": [
+        -0.000942973,
+        7.26993e-05
+       ],
+       "share_not_better": 0.9565,
+       "sequences": 150
+      },
+      {
+       "weights": {
+        "0": 0.65,
+        "1": 0.65
+       },
+       "diff": -0.000263224,
+       "ci95": [
+        -0.000594975,
+        5.01791e-05
+       ],
+       "share_not_better": 0.9525,
+       "sequences": 150
+      }
+     ],
+     "activity_quartile": [
+      {
+       "weights": {
+        "0": 0.3,
+        "1": 0.45,
+        "2": 0.65,
+        "3": 0.4
+       },
+       "diff": 0.000448941,
+       "ci95": [
+        -0.000466065,
+        0.00136863
+       ],
+       "share_not_better": 0.1685,
+       "sequences": 150
+      },
+      {
+       "weights": {
+        "0": 0.3,
+        "1": 0.7,
+        "2": 0.95,
+        "3": 0.55
+       },
+       "diff": -0.000191442,
+       "ci95": [
+        -0.00137367,
+        0.000934016
+       ],
+       "share_not_better": 0.626,
+       "sequences": 150
+      }
+     ],
+     "tick_unit": [
+      {
+       "weights": {
+        "0": 0.45,
+        "1": 0.75,
+        "2": 0.2,
+        "3": 0.35
+       },
+       "diff": 0.00133087,
+       "ci95": [
+        0.000458704,
+        0.0022462
+       ],
+       "share_not_better": 0.002,
+       "sequences": 150
+      },
+      {
+       "weights": {
+        "0": 0.5,
+        "1": 1.0,
+        "2": 0.0,
+        "3": 0.75
+       },
+       "diff": -0.000315185,
+       "ci95": [
+        -0.0018802,
+        0.00122442
+       ],
+       "share_not_better": 0.648,
+       "sequences": 150
+      }
+     ]
+    }
+   }
+  }
+ },
+ "fold0_check": {
+  "sequences": 300,
+  "anchor_alone": 0.450641,
+  "anchor_plus_seed": 0.455677,
+  "partners": {
+   "lstm": {
+    "alone": 0.428143,
+    "pair": 0.450095,
+    "vs_anchor": {
+     "diff": -0.000546553,
+     "ci95": [
+      -0.00255383,
+      0.00139217
+     ],
+     "share_not_better": 0.688,
+     "sequences": 300
+    },
+    "vs_anchor_plus_seed": {
+     "diff": -0.00558237,
+     "ci95": [
+      -0.00815888,
+      -0.00325763
+     ],
+     "share_not_better": 1.0,
+     "sequences": 300
+    }
+   },
+   "timing": {
+    "alone": 0.445282,
+    "pair": 0.452013,
+    "vs_anchor": {
+     "diff": 0.00137148,
+     "ci95": [
+      -0.000510086,
+      0.00321126
+     ],
+     "share_not_better": 0.077,
+     "sequences": 300
+    },
+    "vs_anchor_plus_seed": {
+     "diff": -0.00366433,
+     "ci95": [
+      -0.00562115,
+      -0.00160901
+     ],
+     "share_not_better": 1.0,
+     "sequences": 300
+    }
+   },
+   "h160": {
+    "alone": 0.444037,
+    "pair": 0.451032,
+    "vs_anchor": {
+     "diff": 0.000390396,
+     "ci95": [
+      -0.00146513,
+      0.0022251
+     ],
+     "share_not_better": 0.346,
+     "sequences": 300
+    },
+    "vs_anchor_plus_seed": {
+     "diff": -0.00464542,
+     "ci95": [
+      -0.00658668,
+      -0.0026977
+     ],
+     "share_not_better": 1.0,
+     "sequences": 300
+    }
+   }
+  }
+ }
+}

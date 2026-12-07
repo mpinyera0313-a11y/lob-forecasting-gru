@@ -1,0 +1,184 @@
+{
+ "half_b_sequences": 937,
+ "runs": {
+  "control_s42": "training/runs/laptop_20261102_scoredloss/runs/scoredloss_control_s42_20261102_185021",
+  "control_s43": "training/runs/laptop_20261102_scoredloss/runs/scoredloss_control_s43_20261102_202832",
+  "scored_only_s42": "training/runs/laptop_20261102_scoredloss/runs/scoredloss_scored_only_s42_20261102_193705",
+  "scored_only_s43": "training/runs/laptop_20261102_scoredloss/runs/scoredloss_scored_only_s43_20261102_204845",
+  "scored_w025_s42": "training/runs/laptop_20261102_scoredloss/runs/scoredloss_scored_w025_s42_20261102_200707",
+  "scored_w025_s43": "training/runs/laptop_20261102_scoredloss/runs/scoredloss_scored_w025_s43_20261102_211037"
+ },
+ "wp": {
+  "control_s42": {
+   "scored": 0.6297329627805829,
+   "all": 0.4718084073446883
+  },
+  "control_s43": {
+   "scored": 0.6343431805755078,
+   "all": 0.47510630925972747
+  },
+  "scored_only_s42": {
+   "scored": 0.6507086919938755,
+   "all": 0.429789210195175
+  },
+  "scored_only_s43": {
+   "scored": 0.6503964616007407,
+   "all": 0.4292459269287192
+  },
+  "scored_w025_s42": {
+   "scored": 0.6434644337203739,
+   "all": 0.47218421811174605
+  },
+  "scored_w025_s43": {
+   "scored": 0.6480099404201181,
+   "all": 0.4759557851617584
+  }
+ },
+ "vs_control": {
+  "scored_only": {
+   "scored": {
+    "s42": {
+     "diff": 0.020975729213291938,
+     "ci95": [
+      0.01781153943285995,
+      0.024139571333724713
+     ],
+     "share_not_better": 0.0,
+     "sequences": 937
+    },
+    "s43": {
+     "diff": 0.01605328102523229,
+     "ci95": [
+      0.013048232212976046,
+      0.01906630387372632
+     ],
+     "share_not_better": 0.0,
+     "sequences": 937
+    },
+    "seed_mean": {
+     "diff": 0.018514505119262115,
+     "ci95": [
+      0.015493654350423157,
+      0.02155052171120649
+     ]
+    }
+   },
+   "all": {
+    "s42": {
+     "diff": -0.0420191971495133,
+     "ci95": [
+      -0.045829802791568716,
+      -0.038271142557810056
+     ],
+     "share_not_better": 1.0,
+     "sequences": 937
+    },
+    "s43": {
+     "diff": -0.04586038233100698,
+     "ci95": [
+      -0.049948312174276054,
+      -0.042012996493898856
+     ],
+     "share_not_better": 1.0,
+     "sequences": 937
+    },
+    "seed_mean": {
+     "diff": -0.04393978974026014,
+     "ci95": [
+      -0.04782598508743861,
+      -0.0403246452447733
+     ]
+    }
+   },
+   "passes_decision_rule": false
+  },
+  "scored_w025": {
+   "scored": {
+    "s42": {
+     "diff": 0.013731470939790769,
+     "ci95": [
+      0.012445298646430843,
+      0.01513021585627751
+     ],
+     "share_not_better": 0.0,
+     "sequences": 937
+    },
+    "s43": {
+     "diff": 0.013666759844608967,
+     "ci95": [
+      0.012300661126399182,
+      0.015114287766131919
+     ],
+     "share_not_better": 0.0,
+     "sequences": 937
+    },
+    "seed_mean": {
+     "diff": 0.013699115392199868,
+     "ci95": [
+      0.012401957690575612,
+      0.015100065907078014
+     ]
+    }
+   },
+   "all": {
+    "s42": {
+     "diff": 0.00037581076705694993,
+     "ci95": [
+      -0.00039516790375953155,
+      0.0011524080090052763
+     ],
+     "share_not_better": 0.1775,
+     "sequences": 937
+    },
+    "s43": {
+     "diff": 0.0008494759020309384,
+     "ci95": [
+      9.635549555792183e-05,
+      0.0015693268943218568
+     ],
+     "share_not_better": 0.0135,
+     "sequences": 937
+    },
+    "seed_mean": {
+     "diff": 0.0006126433345439442,
+     "ci95": [
+      -0.0001397970806421525,
+      0.0013155399192124795
+     ]
+    }
+   },
+   "passes_decision_rule": true
+  }
+ },
+ "share_abs_y_gt_1": {
+  "scored": 0.35372232760661726,
+  "other": 0.269942603204082
+ },
+ "share_rows_scored": 0.09445243818159227,
+ "training": {
+  "control_s42": {
+   "steps": 441,
+   "minutes": 46.5
+  },
+  "control_s43": {
+   "steps": 441,
+   "minutes": 20.1
+  },
+  "scored_only_s42": {
+   "steps": 441,
+   "minutes": 29.8
+  },
+  "scored_only_s43": {
+   "steps": 441,
+   "minutes": 21.7
+  },
+  "scored_w025_s42": {
+   "steps": 441,
+   "minutes": 21.2
+  },
+  "scored_w025_s43": {
+   "steps": 441,
+   "minutes": 20.1
+  }
+ }
+}
