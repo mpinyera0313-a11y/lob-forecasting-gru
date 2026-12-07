@@ -1,0 +1,14 @@
+experiment,change,judge,delta,ci_low,ci_high,outcome
+gru_h128_seed43,Second seed (noise control),fold 0,0.0010,-0.0001,0.0020,reference
+gru_h128_wmse,Weighted MSE loss instead of weighted Pearson,fold 0,-0.0012,-0.0022,-0.0002,dropped
+lstm_h128,LSTM instead of GRU,fold 0,-0.0132,-0.0156,-0.0107,dropped
+gru_h128_l3,3 GRU layers instead of 2,fold 0,0.0007,-0.0001,0.0016,dropped
+gru_h160,Hidden size 160 instead of 128,fold 0,0.0010,0.0001,0.0018,dropped
+gru_h128_drop01,Dropout 0.1,fold 0,-0.0004,-0.0007,0.0000,dropped
+gru_h128_b256,Batch 256 instead of 64,fold 0,-0.0098,-0.0112,-0.0083,dropped
+gru_h128_tick,Tick-size input feature,fold 0,-0.0012,-0.0030,0.0004,dropped
+gru_h128_timing,Event-timing input features,fold 0,0.0006,-0.0004,0.0017,dropped
+gru_h128_ep6,6 epochs instead of 3,fold 0,0.0027,0.0010,0.0044,kept
+ensemble_b2_seed43,Two-seed ensemble,fold 0,0.0028,0.0023,0.0033,kept
+gru_h128_plusvalid,Train on train + valid,fold 0 rest,0.0025,0.0015,0.0034,kept
+gru_h128_plusvalid_ep6,Train + valid and 6 epochs,fold 0 rest,0.0064,0.0046,0.0082,kept

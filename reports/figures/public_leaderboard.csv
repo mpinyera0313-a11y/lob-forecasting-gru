@@ -1,0 +1,10 @@
+date,submission,public_wp,server_minutes
+2026-10-27,gru_small (1k sequences),0.61800,35.5
+2026-10-27,gru_h128 (B2),0.64840,35.3
+2026-10-28,gru_h128_ep6,0.64946,34.6
+2026-10-28,B2 + seed 43 ensemble,0.64978,53.1
+2026-10-28,gru_h128_plusvalid,0.65176,35.2
+2026-10-29,gru_h128_plusvalid_ep6,0.65381,34.8
+2026-10-29,plusvalid_ep6 two-seed ensemble,0.65487,58.3
+2026-11-02,alldata_ep6,0.65309,24.4
+2026-11-02,alldata_ep6 two-seed ensemble,0.65472,44.7
